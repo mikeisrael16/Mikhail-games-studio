@@ -139,10 +139,10 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 .games{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:34px;width:100%;max-width:980px}
 .tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .25s}
 .tile:hover{transform:translateY(-5px)}
-.tile .ic{position:relative;width:100%;aspect-ratio:1;border-radius:24%;overflow:hidden;padding:3px;background:linear-gradient(145deg,#f3f4f6,#7d838d 45%,var(--tc,#ff8a1f));box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.4),0 0 26px var(--tg,rgba(255,138,31,.25))}
-.tile .ic img{width:100%;height:100%;object-fit:cover;border-radius:22%;display:block}
-.tile .ic::after{content:"";position:absolute;inset:3px;border-radius:22%;background:linear-gradient(160deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,0) 38%),linear-gradient(transparent 55%,rgba(0,0,0,.35));pointer-events:none}
-.tile:hover .ic{box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4),0 0 36px var(--tg,rgba(255,138,31,.45))}
+.tile .ic{position:relative;width:100%;aspect-ratio:1;border-radius:22%;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12)}
+.tile .ic img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .ic::after{content:"";position:absolute;inset:0;border-radius:22%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);pointer-events:none}
+.tile:hover .ic{box-shadow:0 16px 36px rgba(0,0,0,.6),0 0 0 2px var(--tc,#ff8a1f)}
 .tile b{font:800 12.5px/1.15 var(--hf);text-transform:uppercase;letter-spacing:.02em;min-height:2.3em;display:flex;align-items:center}
 .tile small{font:800 9px var(--hf);letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:999px;white-space:nowrap}
 .t-live{--tc:#22c55e;--tg:rgba(34,197,94,.35)}.t-test{--tc:#e0301e;--tg:rgba(224,48,30,.35)}.t-dev{--tc:#ff8a1f;--tg:rgba(255,138,31,.25)}
@@ -389,7 +389,6 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
           <li><span data-t="ap_f3"><b>13 days of story.</b> Two endings, Russian and English, made for a phone held upright.</span></li>
         </ul>
         <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Apteka-2030/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
-        <a class="gh rv" href="https://github.com/mikeisrael16/Apteka-2030" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Apteka-2030</a>
       </div>
       <div class="media rv order-media" data-media>
         <div class="track portrait">
@@ -420,7 +419,6 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
           <li><span data-t="st_f3"><b>A book and a game.</b> The story opens as a book you can leaf through; Russian, English and Hebrew.</span></li>
         </ul>
         <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Stavka-na-Chempuona/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
-        <a class="gh rv" href="https://github.com/mikeisrael16/Stavka-na-Chempuona" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Stavka-na-Chempuona</a>
       </div>
       <div class="media rv order-media" data-media>
         <div class="track">
@@ -450,7 +448,6 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
           <li><span data-t="ga_f3"><b>Races and the car market.</b> Flip cars, then take them to street races on the bypass road.</span></li>
         </ul>
         <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Garage-release-version-1.0.0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
-        <a class="gh rv" href="https://github.com/mikeisrael16/Garage-release-version-1.0.0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Garage-release-version-1.0.0</a>
       </div>
       <div class="media rv order-media" data-media>
         <div class="track portrait">
