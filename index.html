@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mikhail Game Studio — games</title>
-<meta name="description" content="Mikhail Game Studio — independent game studio. Survive in Nizhnevartovsk 2030 on Google Play, Molot in closed testing, IDF vs Terror in development.">
+<meta name="description" content="Mikhail Game Studio is a creative indie game development studio: Survive in Nizhnevartovsk 2030, Molot, IDF vs Terror, Pharmacy 2030, Bet on the Champion, Garage in Nizhnevartovsk.">
 <meta property="og:title" content="Mikhail Game Studio">
 <meta property="og:description" content="Survive in Nizhnevartovsk 2030 — out now on Google Play. Molot — join the closed test.">
 <meta property="og:image" content="https://mikeisrael16.github.io/Mikhail-games-studio/assets/survive/03-map.jpg">
@@ -43,7 +43,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:c
 .lang button{border:0;background:transparent;color:var(--muted);font:800 12px var(--hf);letter-spacing:.1em;padding:7px 11px;border-radius:999px;cursor:pointer;transition:.2s}
 .lang button.on{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#1a1007;box-shadow:0 2px 12px var(--glow)}
 .hdr-r{display:flex;align-items:center;gap:10px}
-@media (max-width:900px){.nav{display:none}}
+@media (max-width:1180px){.nav{display:none}}
 @media (max-width:420px){.brand span{display:none}}
 
 /* dots nav */
@@ -102,6 +102,17 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 .marr button:hover{border-color:var(--accent);color:var(--accent)}
 .swipe-tip{font:600 11px var(--hf);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);opacity:.8}
 
+/* portrait games (phone screens) */
+.track.portrait figure{flex:0 0 calc(50% - 7px)}
+.track.portrait img,.track.portrait video{aspect-ratio:390/844;object-fit:cover}
+.gh{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.gh:hover{color:var(--text)}
+.gh svg{width:16px;height:16px}
+#apteka{background:radial-gradient(ellipse at 15% 10%,#3a3f2a 0%,#1c1f17 45%,#0f110c 100%);--accent:#c9b458;--accent2:#e8da8a;--glow:rgba(201,180,88,.4)}
+#apteka .badge,#stavka .badge,#garage .badge{color:var(--accent2)}
+#stavka{background:radial-gradient(ellipse at 80% 0%,#4a2a5e 0%,#1d1426 50%,#0d0a12 100%);--accent:#d4a24c;--accent2:#f0c878;--glow:rgba(212,162,76,.4)}
+#stavka h2{font-family:Georgia,'Times New Roman',serif;text-transform:none;font-weight:700}
+#garage{background:linear-gradient(180deg,#1d2a3a 0%,#2b3a4c 55%,#4a5868 100%);--accent:#e07a2e;--accent2:#ffa45c;--glow:rgba(224,122,46,.4)}
 /* steps */
 .steps{display:grid;gap:12px;margin-top:22px;counter-reset:st}
 .step{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
@@ -125,16 +136,17 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 .hero-logo{width:clamp(96px,14vw,150px);filter:drop-shadow(0 0 30px var(--glow));margin-bottom:18px;animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 #studio p.lead{margin:20px auto 0;text-align:center}
-.games{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;width:100%;max-width:900px}
-.gcard{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:16/10;border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 50px rgba(0,0,0,.5);transition:.25s;text-align:left}
-.gcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.gcard::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.88))}
-.gcard:hover{transform:translateY(-4px);border-color:var(--accent)}
-.gcard:hover img{transform:scale(1.05)}
-.gcard div{position:absolute;left:14px;right:14px;bottom:12px;z-index:2}
-.gcard b{display:block;font:800 15px/1.15 var(--hf);text-transform:uppercase}
-.gcard small{display:inline-block;margin-top:6px;font:700 10px var(--hf);letter-spacing:.14em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
-.st-live{background:#1f8f4e;color:#fff}.st-test{background:var(--red);color:#fff}.st-dev{background:#6b7280;color:#fff}
+.games{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:34px;width:100%;max-width:980px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .25s}
+.tile:hover{transform:translateY(-5px)}
+.tile .ic{position:relative;width:100%;aspect-ratio:1;border-radius:24%;overflow:hidden;padding:3px;background:linear-gradient(145deg,#f3f4f6,#7d838d 45%,var(--tc,#ff8a1f));box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.4),0 0 26px var(--tg,rgba(255,138,31,.25))}
+.tile .ic img{width:100%;height:100%;object-fit:cover;border-radius:22%;display:block}
+.tile .ic::after{content:"";position:absolute;inset:3px;border-radius:22%;background:linear-gradient(160deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,0) 38%),linear-gradient(transparent 55%,rgba(0,0,0,.35));pointer-events:none}
+.tile:hover .ic{box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4),0 0 36px var(--tg,rgba(255,138,31,.45))}
+.tile b{font:800 12.5px/1.15 var(--hf);text-transform:uppercase;letter-spacing:.02em;min-height:2.3em;display:flex;align-items:center}
+.tile small{font:800 9px var(--hf);letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.t-live{--tc:#22c55e;--tg:rgba(34,197,94,.35)}.t-test{--tc:#e0301e;--tg:rgba(224,48,30,.35)}.t-dev{--tc:#ff8a1f;--tg:rgba(255,138,31,.25)}
+.st-live{background:#1f8f4e;color:#fff}.st-test{background:var(--red);color:#fff}.st-dev{background:#4b5563;color:#fff}
 .scroll-hint{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;font:600 11px var(--hf);letter-spacing:.3em;color:var(--muted);text-transform:uppercase}
 .scroll-hint span{width:22px;height:36px;border:2px solid var(--muted);border-radius:12px;position:relative}
 .scroll-hint span::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--accent);animation:wheel 1.6s infinite}
@@ -174,15 +186,14 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
 .in .rv:nth-child(2){transition-delay:.08s}.in .rv:nth-child(3){transition-delay:.16s}.in .rv:nth-child(4){transition-delay:.24s}.in .rv:nth-child(5){transition-delay:.32s}.in .rv:nth-child(6){transition-delay:.4s}
 
 @media (max-width:900px){
+  .track.portrait figure{flex:0 0 72%}
   .deck{scroll-snap-type:y proximity}
   .split,#survive-dl .dlgrid,#molot-test .dlgrid{grid-template-columns:1fr;gap:24px}
   .slide{padding:76px 16px 56px}
   .dots{display:none}
-  .games{grid-template-columns:1fr;gap:10px;max-width:420px}
-  .gcard{aspect-ratio:auto;height:96px}
-  .gcard img{object-position:center 40%}
-  .gcard::after{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 100%)}
-  .gcard div{top:50%;bottom:auto;transform:translateY(-50%)}
+  .games{grid-template-columns:repeat(3,1fr);gap:16px 12px;max-width:420px;margin-top:26px}
+  .tile b{font-size:10.5px}
+  .tile small{font-size:8px;padding:3px 7px;letter-spacing:.08em}
   .qr{display:none}
   .order-media{order:-1}
   .scroll-hint{display:none}
@@ -203,7 +214,10 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
   <nav class="nav" id="nav">
     <a href="#survive" data-t="nav1">Survive 2030</a>
     <a href="#molot" data-t="nav2">Molot</a>
-    <a href="#idf">IDF vs Terror</a>
+    <a href="#idf">IDF</a>
+    <a href="#apteka" data-t="nav3">Pharmacy</a>
+    <a href="#stavka" data-t="nav4">Champion</a>
+    <a href="#garage" data-t="nav5">Garage</a>
   </nav>
   <div class="hdr-r"><div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button></div></div>
 </header>
@@ -218,11 +232,14 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
       <img class="hero-logo rv" src="assets/studio/logo-mark.png" alt="Mikhail Game Studio">
       <div class="kicker rv" data-t="s_kick">Independent game studio</div>
       <h1 class="rv" style="margin-top:14px">Mikhail<br>Game Studio</h1>
-      <p class="lead rv" data-t="s_lead">We make story-driven games about places we know: snowbound Siberian cities, the wild Russia of the 90s, and stubborn heroes who refuse to give up. Every game is made by hand — the art, the story and the code.</p>
+      <p class="lead rv" data-t="s_lead">Mikhail Game Studio is a creative indie game development studio. We focus on deep, compelling storytelling and atmospheric worlds that hook you from the very first minute. Join our journey and become part of new adventures!</p>
       <div class="games rv">
-        <a class="gcard" href="#survive"><img src="assets/survive/03-map.jpg" alt=""><div><b>Survive in Nizhnevartovsk 2030</b><small class="st-live" data-t="st_live">Out on Google Play</small></div></a>
-        <a class="gcard" href="#molot"><img src="assets/molot/02-garages.jpg" alt=""><div><b data-t="molot_name">Molot</b><small class="st-test" data-t="st_test">Closed test</small></div></a>
-        <a class="gcard" href="#idf"><img src="assets/idf/03-paris.jpg" alt=""><div><b>IDF vs Terror</b><small class="st-dev" data-t="st_dev">In development</small></div></a>
+        <a class="tile t-live" href="#survive"><span class="ic"><img src="assets/tiles/survive.jpg" alt=""></span><b data-t="tl_sv">Survive 2030</b><small class="st-live" data-t="st_live">On Google Play</small></a>
+        <a class="tile t-test" href="#molot"><span class="ic"><img src="assets/tiles/molot.jpg" alt=""></span><b data-t="molot_name">Molot</b><small class="st-test" data-t="st_test">Closed test</small></a>
+        <a class="tile t-dev" href="#idf"><span class="ic"><img src="assets/tiles/idf.jpg" alt=""></span><b>IDF vs Terror</b><small class="st-dev" data-t="st_dev">In development</small></a>
+        <a class="tile t-dev" href="#apteka"><span class="ic"><img src="assets/tiles/apteka.jpg" alt=""></span><b data-t="tl_ap">Pharmacy 2030</b><small class="st-dev" data-t="st_dev">In development</small></a>
+        <a class="tile t-dev" href="#stavka"><span class="ic"><img src="assets/tiles/stavka.jpg" alt=""></span><b data-t="tl_st">Bet on the Champion</b><small class="st-dev" data-t="st_dev">In development</small></a>
+        <a class="tile t-dev" href="#garage"><span class="ic"><img src="assets/tiles/garage.jpg" alt=""></span><b data-t="tl_ga">Garage</b><small class="st-dev" data-t="st_dev">In development</small></a>
       </div>
     </div>
     <div class="scroll-hint"><span></span><em style="font-style:normal" data-t="swipe">Swipe</em></div>
@@ -359,6 +376,98 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
     </div>
   </section>
 
+  <!-- ============ APTEKA ============ -->
+  <section class="slide" id="apteka">
+    <div class="wrap split">
+      <div>
+        <div class="badge rv"><i></i><span data-t="dev_badge">In development</span></div>
+        <h2 class="rv" data-t="ap_title">Nizhnevartovsk 2030: Pharmacy</h2>
+        <p class="lead rv" data-t="ap_lead">Nuclear winter, military rule, ration talons. You are the pharmacist of State Pharmacy Point №4, and the only thing between people and the medicine is your armoured window. Check passports and talons, measure radiation with a dosimeter, spot forged seals — and decide who gets help.</p>
+        <ul class="feats rv">
+          <li><span data-t="ap_f1"><b>Every visitor is a choice.</b> Follow the rules or save a life — bribes, black market deals and lies all have consequences.</span></li>
+          <li><span data-t="ap_f2"><b>Audits and a family at home.</b> Captain Gromov checks your books, while your wife and children wait for money and medicine.</span></li>
+          <li><span data-t="ap_f3"><b>13 days of story.</b> Two endings, Russian and English, made for a phone held upright.</span></li>
+        </ul>
+        <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Apteka-2030/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
+        <a class="gh rv" href="https://github.com/mikeisrael16/Apteka-2030" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Apteka-2030</a>
+      </div>
+      <div class="media rv order-media" data-media>
+        <div class="track portrait">
+          <figure class="vid"><video src="assets/apteka/gameplay.mp4" poster="assets/apteka/poster.jpg" playsinline preload="none" controls></video><button class="playov" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption data-t="gameplay">Gameplay video</figcaption></figure>
+          <figure><img src="assets/apteka/01-menu.jpg" alt="" loading="lazy"><figcaption data-t="ap_c1">Main menu</figcaption></figure>
+          <figure><img src="assets/apteka/02-window.jpg" alt="" loading="lazy"><figcaption data-t="ap_c2">The window</figcaption></figure>
+          <figure><img src="assets/apteka/03-documents.jpg" alt="" loading="lazy"><figcaption data-t="ap_c3">Document check</figcaption></figure>
+          <figure><img src="assets/apteka/04-stamp.jpg" alt="" loading="lazy"><figcaption data-t="ap_c4">Approved</figcaption></figure>
+          <figure><img src="assets/apteka/05-dosimeter.jpg" alt="" loading="lazy"><figcaption data-t="ap_c5">Red zone</figcaption></figure>
+          <figure><img src="assets/apteka/06-forged-seal.jpg" alt="" loading="lazy"><figcaption data-t="ap_c6">Forged seal</figcaption></figure>
+          <figure><img src="assets/apteka/07-bribe.jpg" alt="" loading="lazy"><figcaption data-t="ap_c7">The bribe</figcaption></figure>
+        </div>
+        <div class="mnav"><div class="mdots"></div><span class="swipe-tip" data-t="swipe_lr">← swipe →</span><div class="marr"><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STAVKA ============ -->
+  <section class="slide grid-bg" id="stavka">
+    <div class="wrap split">
+      <div>
+        <div class="badge rv"><i></i><span data-t="dev_badge">In development</span></div>
+        <h2 class="rv" data-t="st_title">Bet on the Champion</h2>
+        <p class="lead rv" data-t="st_lead">A pixel-art noir detective based on the novel by Mikhail Greenberg. London, 2008: Chelsea captain Gary Jones misses the decisive penalty in the Champions League final — and soon he is found dead in a back alley. Detective Steven takes the case.</p>
+        <ul class="feats rv">
+          <li><span data-t="st_f1"><b>Investigate.</b> Examine the crime scene, question witnesses and suspects, collect every clue.</span></li>
+          <li><span data-t="st_f2"><b>Think like a detective.</b> Rebuild the timeline and answer the chief's questions in the case report.</span></li>
+          <li><span data-t="st_f3"><b>A book and a game.</b> The story opens as a book you can leaf through; Russian, English and Hebrew.</span></li>
+        </ul>
+        <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Stavka-na-Chempuona/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
+        <a class="gh rv" href="https://github.com/mikeisrael16/Stavka-na-Chempuona" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Stavka-na-Chempuona</a>
+      </div>
+      <div class="media rv order-media" data-media>
+        <div class="track">
+          <figure class="vid"><video src="assets/stavka/gameplay.mp4" poster="assets/stavka/poster.jpg" playsinline preload="none" controls></video><button class="playov" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption data-t="gameplay">Gameplay video</figcaption></figure>
+          <figure><img src="assets/stavka/01-book.jpg" alt="" loading="lazy"><figcaption data-t="st_c1">The book</figcaption></figure>
+          <figure><img src="assets/stavka/02-final.jpg" alt="" loading="lazy"><figcaption data-t="st_c2">The final, 2008</figcaption></figure>
+          <figure><img src="assets/stavka/03-home.jpg" alt="" loading="lazy"><figcaption data-t="st_c3">A ruined weekend</figcaption></figure>
+          <figure><img src="assets/stavka/04-crime-scene.jpg" alt="" loading="lazy"><figcaption data-t="st_c4">Crime scene</figcaption></figure>
+          <figure><img src="assets/stavka/05-questions.jpg" alt="" loading="lazy"><figcaption data-t="st_c5">Questioning</figcaption></figure>
+          <figure><img src="assets/stavka/06-alley.jpg" alt="" loading="lazy"><figcaption data-t="st_c6">Off to the station</figcaption></figure>
+        </div>
+        <div class="mnav"><div class="mdots"></div><span class="swipe-tip" data-t="swipe_lr">← swipe →</span><div class="marr"><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GARAGE ============ -->
+  <section class="slide" id="garage">
+    <div class="wrap split">
+      <div>
+        <div class="badge rv"><i></i><span data-t="dev_badge">In development</span></div>
+        <h2 class="rv" data-t="ga_title">Garage in Nizhnevartovsk</h2>
+        <p class="lead rv" data-t="ga_lead">Nizhnevartovsk in the 2000s, −30 °C. Petya opens his own garage, box №95, with one free bay and big dreams. Repair cars for clients, buy wrecks, fix them up and sell them at a profit — and learn to deal with gopniks, a crooked militiaman and the local mafia.</p>
+        <ul class="feats rv">
+          <li><span data-t="ga_f1"><b>Your own garage.</b> Diagnose breakdowns, buy new or used parts at Hamzat's market, open more bays.</span></li>
+          <li><span data-t="ga_f2"><b>A story with choices.</b> A Hummer from a friend leaving for Israel, a tank called “Panther”, racketeers — every decision matters.</span></li>
+          <li><span data-t="ga_f3"><b>Races and the car market.</b> Flip cars, then take them to street races on the bypass road.</span></li>
+        </ul>
+        <div class="btns rv"><a class="cta" href="https://mikeisrael16.github.io/Garage-release-version-1.0.0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="play_gh">Play on GitHub</span></a></div>
+        <a class="gh rv" href="https://github.com/mikeisrael16/Garage-release-version-1.0.0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/mikeisrael16/Garage-release-version-1.0.0</a>
+      </div>
+      <div class="media rv order-media" data-media>
+        <div class="track portrait">
+          <figure class="vid"><video src="assets/garage/gameplay.mp4" poster="assets/garage/poster.jpg" playsinline preload="none" controls></video><button class="playov" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption data-t="gameplay">Gameplay video</figcaption></figure>
+          <figure><img src="assets/garage/01-title.jpg" alt="" loading="lazy"><figcaption data-t="ga_c1">Main menu</figcaption></figure>
+          <figure><img src="assets/garage/02-map.jpg" alt="" loading="lazy"><figcaption data-t="ga_c2">City map</figcaption></figure>
+          <figure><img src="assets/garage/03-misha.jpg" alt="" loading="lazy"><figcaption data-t="ga_c3">Road to Israel</figcaption></figure>
+          <figure><img src="assets/garage/04-gopniks.jpg" alt="" loading="lazy"><figcaption data-t="ga_c4">Gopniks</figcaption></figure>
+          <figure><img src="assets/garage/05-hamzat.jpg" alt="" loading="lazy"><figcaption data-t="ga_c5">Hamzat's parts</figcaption></figure>
+          <figure><img src="assets/garage/06-parts.jpg" alt="" loading="lazy"><figcaption data-t="ga_c6">New or used?</figcaption></figure>
+          <figure><img src="assets/garage/07-tank.jpg" alt="" loading="lazy"><figcaption data-t="ga_c7">A tank in the garage</figcaption></figure>
+        </div>
+        <div class="mnav"><div class="mdots"></div><span class="swipe-tip" data-t="swipe_lr">← swipe →</span><div class="marr"><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
   <section class="slide grid-bg" id="contact">
     <div class="wrap">
@@ -405,7 +514,7 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
     figs.forEach(function(f,i){var b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.onclick=function(){go(i);};md.appendChild(b);});
     var bs=[].slice.call(md.children);
     function go(i){i=(i+figs.length)%figs.length;tr.scrollTo({left:figs[i].offsetLeft-tr.offsetLeft,behavior:'smooth'});}
-    function sync(){var w=tr.clientWidth||1,i=Math.round(tr.scrollLeft/(w+14));if(i!==idx){idx=i;figs.forEach(function(f,j){var v=f.querySelector('video');if(v&&j!==i&&!v.paused)v.pause();});}bs.forEach(function(b,j){b.classList.toggle('on',j===idx);});}
+    function sync(){var fw=(figs[0].offsetWidth||1)+14,i=Math.min(figs.length-1,Math.round(tr.scrollLeft/fw));if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4)i=figs.length-1;if(i!==idx){idx=i;figs.forEach(function(f,j){var v=f.querySelector('video');if(v&&j!==i&&!v.paused)v.pause();});}bs.forEach(function(b,j){b.classList.toggle('on',j===idx);});}
     tr.addEventListener('scroll',function(){window.requestAnimationFrame(sync);},{passive:true});
     m.querySelectorAll('.marr button').forEach(function(b){b.onclick=function(){go(idx+(+b.dataset.d));};});
     figs.forEach(function(f){var v=f.querySelector('video'),p=f.querySelector('.playov');if(!v)return;
@@ -420,10 +529,30 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
 /* ---------- EN / RU ---------- */
 (function(){
   var RU={
-    nav1:'Выжить 2030',nav2:'Молот',
+    nav1:'Выжить 2030',nav2:'Молот',nav3:'Аптека',nav4:'Ставка',nav5:'Гараж',
+    tl_sv:'Выжить 2030',tl_ap:'Аптека 2030',tl_st:'Ставка на чемпиона',tl_ga:'Гараж',
+    dev_badge:'В разработке',play_gh:'Играть на GitHub',
+    ap_title:'Нижневартовск 2030: «Аптека»',
+    ap_lead:'Ядерная зима, военная диктатура, талоны распределения. Вы — провизор Государственного Аптечного Пункта №4, и между людьми и лекарствами — только ваше бронированное окно. Проверяйте паспорта и талоны, меряйте фон дозиметром, ищите поддельные печати — и решайте, кто получит помощь.',
+    ap_f1:'<b>Каждый посетитель — выбор.</b> Действовать по инструкции или спасти жизнь — взятки, чёрный рынок и ложь не проходят бесследно.',
+    ap_f2:'<b>Ревизии и семья дома.</b> Капитан Громов проверяет учёт, а дома ждут жена и дети — им нужны деньги и лекарства.',
+    ap_f3:'<b>13 дней сюжета.</b> Две концовки, русский и английский язык, телефон держим вертикально.',
+    ap_c1:'Главное меню',ap_c2:'Окно выдачи',ap_c3:'Проверка документов',ap_c4:'ВЫДАНО',ap_c5:'Красная зона',ap_c6:'Поддельная печать',ap_c7:'Взятка',
+    st_title:'Ставка на чемпиона',
+    st_lead:'Пиксельный нуарный детектив по книге Михаила Гринберга. Лондон, 2008 год: капитан «Челси» Гари Джонс промахивается с решающего пенальти в финале Лиги чемпионов — а вскоре его находят мёртвым в переулке. За дело берётся детектив Стивен.',
+    st_f1:'<b>Расследование.</b> Осматривайте место преступления, допрашивайте свидетелей и подозреваемых, собирайте улики.',
+    st_f2:'<b>Думайте как сыщик.</b> Восстановите хронологию и ответьте на вопросы шефа в отчёте по делу.',
+    st_f3:'<b>Книга и игра.</b> История открывается как книга, которую можно листать; русский, английский и иврит.',
+    st_c1:'Книга',st_c2:'Финал 2008',st_c3:'Испорченный выходной',st_c4:'Место преступления',st_c5:'Допрос',st_c6:'Едем в участок',
+    ga_title:'Гараж в Нижневартовске',
+    ga_lead:'Нижневартовск, 2000-е, −30 °C. Петя открывает свой гараж — бокс №95, одно рабочее место и большие мечты. Чините машины клиентам, покупайте убитые тачки, восстанавливайте и продавайте с выгодой — и учитесь договариваться с гопниками, продажным милиционером и местной мафией.',
+    ga_f1:'<b>Свой гараж.</b> Ищите поломки, покупайте новые и б/у запчасти у Хамзата на рынке, открывайте новые боксы.',
+    ga_f2:'<b>Сюжет с выбором.</b> Хаммер от друга, уезжающего в Израиль, танк «Пантера», рэкетиры — любое решение имеет значение.',
+    ga_f3:'<b>Гонки и авторынок.</b> Перепродавайте машины и выезжайте на гонки по Объездной.',
+    ga_c1:'Главное меню',ga_c2:'Карта города',ga_c3:'Дорога к Израилю',ga_c4:'Гопники',ga_c5:'Запчасти у Хамзата',ga_c6:'Новая или б/у?',ga_c7:'Танк в гараже',
     s_kick:'Независимая игровая студия',
-    s_lead:'Мы делаем сюжетные игры о местах, которые знаем: заснеженные сибирские города, лихие 90-е и упрямые герои, которые не сдаются. Каждая игра сделана вручную — графика, сюжет и код.',
-    st_live:'Уже в Google Play',st_test:'Закрытый тест',st_dev:'В разработке',molot_name:'Молот',swipe:'Листайте',
+    s_lead:'Mikhail Game Studio — креативная инди-студия по созданию видеоигр. Мы делаем ставку на глубокий, проработанный сюжет и атмосферные миры, которые захватывают с первых минут. Присоединяйтесь к нашему путешествию и станьте частью новых историй!',
+    st_live:'В Google Play',st_test:'Закрытый тест',st_dev:'В разработке',molot_name:'Молот',swipe:'Листайте',
     sv_badge:'Уже в Google Play · 16+',
     sv_title:'Выжить в Нижневартовске <em>2030</em>',
     sv_lead:'Нижневартовск, 18 января 2030 года. Седьмой месяц после ядерного удара, на улице −34 °C. Влад полгода прожил в подвале — и сегодня впервые поднимается на поверхность. Ему нужно пережить зиму и найти жену и дочь, которые за неделю до удара уехали в Тюмень.',
