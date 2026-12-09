@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mikhail Game Studio — games</title>
-<meta name="description" content="Mikhail Game Studio is a creative indie game development studio: Survive in Nizhnevartovsk 2030, Molot, IDF vs Terror, Pharmacy 2030, Bet on the Champion, Garage in Nizhnevartovsk.">
+<meta name="description" content="Mikhail Game Studio is a creative indie game development studio: Checkered Battle (closed beta), Survive in Nizhnevartovsk 2030, Molot, IDF vs Terror, Pharmacy 2030, Bet on the Champion, Garage in Nizhnevartovsk.">
 <meta property="og:title" content="Mikhail Game Studio">
 <meta property="og:description" content="Survive in Nizhnevartovsk 2030 — out now on Google Play. Molot — join the closed test.">
-<meta property="og:image" content="https://mikeisrael16.github.io/Mikhail-games-studio/assets/survive/03-map.jpg">
+<meta property="og:image" content="https://mikeisrael16.github.io/Mikhail-games-studio/assets/checkered/feature.jpg">
 <meta name="theme-color" content="#140f0b">
 <link rel="icon" href="assets/studio/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -113,6 +113,40 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 #stavka{background:radial-gradient(ellipse at 80% 0%,#4a2a5e 0%,#1d1426 50%,#0d0a12 100%);--accent:#d4a24c;--accent2:#f0c878;--glow:rgba(212,162,76,.4)}
 #stavka h2{font-family:Georgia,'Times New Roman',serif;text-transform:none;font-weight:700}
 #garage{background:linear-gradient(180deg,#1d2a3a 0%,#2b3a4c 55%,#4a5868 100%);--accent:#e07a2e;--accent2:#ffa45c;--glow:rgba(224,122,46,.4)}
+/* ===== Checkered Battle (featured) ===== */
+@font-face{font-family:Caveat;font-weight:700;src:url(assets/fonts/caveat-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Caveat;font-weight:700;src:url(assets/fonts/caveat-latin-700-normal.woff2) format('woff2')}
+.feat{position:relative;display:block;width:100%;max-width:900px;margin-top:30px;border-radius:24px;overflow:hidden;aspect-ratio:1024/500;border:3px solid #fff;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 6px rgba(43,76,200,.35);transition:transform .25s;text-align:left}
+.feat:hover{transform:translateY(-4px)}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0) 40%,rgba(10,16,48,.75) 100%)}
+.feat .fb{position:absolute;right:22px;top:50%;transform:translateY(-50%);z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.feat .ribbon{font:800 12px var(--hf);letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:#e0301e;color:#fff;box-shadow:0 4px 14px rgba(224,48,30,.5)}
+.feat .go{font:800 14px var(--hf);letter-spacing:.08em;text-transform:uppercase;padding:12px 18px;border-radius:12px;background:#fff;color:#1a2a6c}
+#checkered,#checkered-test{background-color:#f7f5ee;background-image:linear-gradient(rgba(43,76,200,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(43,76,200,.13) 1px,transparent 1px);background-size:32px 32px;color:#1a1d2e;--accent:#2b4cc8;--accent2:#5b7bff;--glow:rgba(43,76,200,.35)}
+#checkered::before,#checkered-test::before{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:repeating-linear-gradient(#1a1d2e 0 10px,transparent 10px 26px);opacity:.85}
+#checkered h2,#checkered-test h2{font-family:Caveat,'Comic Sans MS',cursive;text-transform:none;font-size:clamp(52px,8vw,96px);letter-spacing:0;color:#111}
+#checkered h2 em{font-style:normal;color:#2b4cc8}
+#checkered .lead,#checkered-test .lead,#checkered .feats li,#checkered-test .step p{color:#3b3f55}
+#checkered .feats li b,#checkered-test .step h4{color:#111}
+#checkered .badge{color:#e0301e}
+#checkered .kicker,#checkered-test .kicker{color:#2b4cc8}
+#checkered .feats li::before{background:#2b4cc8;box-shadow:none}
+#checkered .cta{color:#fff;background:linear-gradient(135deg,#5b7bff,#2b4cc8)}
+#checkered .cta.ghost{background:#fff;color:#1a1d2e;border-color:#1a1d2e}
+#checkered .track figure{background:linear-gradient(#000,#000) padding-box,linear-gradient(135deg,#111,#2b4cc8) border-box}
+#checkered .marr button{color:#1a1d2e;border-color:rgba(0,0,0,.25);background:#fff}
+#checkered .mdots button{background:rgba(0,0,0,.2)}#checkered .mdots button.on{background:#2b4cc8}
+#checkered .swipe-tip{color:#3b3f55}
+#checkered .stat b{display:block;font:900 34px var(--hf);color:#2b4cc8}#checkered .stat span{font-size:12px;color:#3b3f55;letter-spacing:.06em;text-transform:uppercase}
+#checkered .stats{display:flex;gap:26px;margin-top:20px;flex-wrap:wrap}
+#checkered-test .step{background:#fff;border-color:rgba(0,0,0,.12)}
+#checkered-test .step::before{background:linear-gradient(135deg,#5b7bff,#2b4cc8);color:#fff}
+#checkered-test .step a.lnk{background:#2b4cc8;color:#fff}
+#checkered-test .note{background:#fff8e0;border-color:#e0b030;color:#5a4300}#checkered-test .note b{color:#1a1d2e}
+#checkered-test .qr{background:#fff;border-color:rgba(0,0,0,.12)}#checkered-test .qr p{color:#3b3f55}
+#checkered-test .dlgrid{display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
+@media (max-width:900px){#checkered-test .dlgrid{grid-template-columns:1fr;gap:24px}#checkered::before,#checkered-test::before{width:14px}.feat{margin-top:22px}.feat .fb{right:12px}.feat .go{padding:9px 12px;font-size:11px}.feat .ribbon{font-size:9px;padding:5px 9px}}
 /* steps */
 .steps{display:grid;gap:12px;margin-top:22px;counter-reset:st}
 .step{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
@@ -136,7 +170,7 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 .hero-logo{width:clamp(96px,14vw,150px);filter:drop-shadow(0 0 30px var(--glow));margin-bottom:18px;animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 #studio p.lead{margin:20px auto 0;text-align:center}
-.games{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:34px;width:100%;max-width:980px}
+.games{display:grid;grid-template-columns:repeat(8,1fr);gap:16px;margin-top:26px;width:100%;max-width:1060px}
 .tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .25s}
 .tile:hover{transform:translateY(-5px)}
 .tile .ic{position:relative;width:100%;aspect-ratio:1;border-radius:22%;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12)}
@@ -191,9 +225,10 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
   .split,#survive-dl .dlgrid,#molot-test .dlgrid{grid-template-columns:1fr;gap:24px}
   .slide{padding:76px 16px 56px}
   .dots{display:none}
-  .games{grid-template-columns:repeat(3,1fr);gap:16px 12px;max-width:420px;margin-top:26px}
-  .tile b{font-size:10.5px}
-  .tile small{font-size:8px;padding:3px 7px;letter-spacing:.08em}
+  .games{grid-template-columns:repeat(4,1fr);gap:14px 10px;max-width:440px;margin-top:20px}
+  .tile b{font-size:9.5px;min-height:2.4em}
+  .tile small{font-size:7px;padding:3px 6px;letter-spacing:.06em}
+  .tile .ic{border-radius:22%}
   .qr{display:none}
   .order-media{order:-1}
   .scroll-hint{display:none}
@@ -212,6 +247,7 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
 <header>
   <a class="brand" href="#studio"><img src="assets/studio/logo-mark.png" alt=""><span>Mikhail Game Studio</span></a>
   <nav class="nav" id="nav">
+    <a href="#checkered" data-t="nav0">Checkered Battle</a>
     <a href="#survive" data-t="nav1">Survive 2030</a>
     <a href="#molot" data-t="nav2">Molot</a>
     <a href="#idf">IDF</a>
@@ -233,16 +269,67 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
       <div class="kicker rv" data-t="s_kick">Independent game studio</div>
       <h1 class="rv" style="margin-top:14px">Mikhail<br>Game Studio</h1>
       <p class="lead rv" data-t="s_lead">Mikhail Game Studio is a creative indie game development studio. We focus on deep, compelling storytelling and atmospheric worlds that hook you from the very first minute. Join our journey and become part of new adventures!</p>
+      <a class="feat rv" href="#checkered"><img src="assets/checkered/feature.jpg" alt="Checkered Battle"><span class="fb"><span class="ribbon" data-t="feat_rib">New · Closed beta</span><span class="go" data-t="feat_go">Join the beta →</span></span></a>
       <div class="games rv">
+        <a class="tile t-test" href="#checkered"><span class="ic"><img src="assets/tiles/checkered.jpg" alt=""></span><b data-t="tl_cb">Checkered Battle</b><small class="st-test" data-t="st_test">Closed test</small></a>
         <a class="tile t-live" href="#survive"><span class="ic"><img src="assets/tiles/survive.jpg" alt=""></span><b data-t="tl_sv">Survive 2030</b><small class="st-live" data-t="st_live">On Google Play</small></a>
         <a class="tile t-test" href="#molot"><span class="ic"><img src="assets/tiles/molot.jpg" alt=""></span><b data-t="molot_name">Molot</b><small class="st-test" data-t="st_test">Closed test</small></a>
         <a class="tile t-dev" href="#idf"><span class="ic"><img src="assets/tiles/idf.jpg" alt=""></span><b>IDF vs Terror</b><small class="st-dev" data-t="st_dev">In development</small></a>
         <a class="tile t-dev" href="#apteka"><span class="ic"><img src="assets/tiles/apteka.jpg" alt=""></span><b data-t="tl_ap">Pharmacy 2030</b><small class="st-dev" data-t="st_dev">In development</small></a>
         <a class="tile t-dev" href="#stavka"><span class="ic"><img src="assets/tiles/stavka.jpg" alt=""></span><b data-t="tl_st">Bet on the Champion</b><small class="st-dev" data-t="st_dev">In development</small></a>
         <a class="tile t-dev" href="#garage"><span class="ic"><img src="assets/tiles/garage.jpg" alt=""></span><b data-t="tl_ga">Garage</b><small class="st-dev" data-t="st_dev">In development</small></a>
+        <a class="tile t-dev tile-more" href="#contact"><span class="ic" style="display:grid;place-items:center;background:#2a1d14;font:900 44px Montserrat;color:#ff8a1f">+</span><b data-t="tl_more">More soon</b><small class="st-dev" data-t="st_soon">Coming</small></a>
       </div>
     </div>
     <div class="scroll-hint"><span></span><em style="font-style:normal" data-t="swipe">Swipe</em></div>
+  </section>
+
+  <!-- ============ CHECKERED BATTLE (main game) ============ -->
+  <section class="slide" id="checkered">
+    <div class="wrap split">
+      <div>
+        <div class="badge rv"><i></i><span data-t="cb_badge">Closed beta on Google Play · Android</span></div>
+        <h2 class="rv" data-t="cb_title">Checkered <em>Battle</em></h2>
+        <p class="lead rv" data-t="cb_lead">A tower defense drawn with a felt-tip pen in a squared notebook. Draw your soldiers right on the map with your finger, collect ink from fallen enemies and hold the base — from knights and catapults to tanks and robots.</p>
+        <ul class="feats rv">
+          <li><span data-t="cb_f1"><b>Four eras of war.</b> Middle Ages, World War II, our days and the future — each with its own units, enemies and bosses.</span></li>
+          <li><span data-t="cb_f2"><b>Draw to fight.</b> Units appear where you draw them; ink from defeated enemies is your only currency.</span></li>
+          <li><span data-t="cb_f3"><b>Weather, bosses, upgrades.</b> Storms, fog and night battles, a shop for upgrades and three difficulty levels.</span></li>
+        </ul>
+        <div class="stats rv"><div class="stat"><b>4</b><span data-t="cb_s1">Eras</span></div><div class="stat"><b>40</b><span data-t="cb_s2">Levels</span></div><div class="stat"><b>3</b><span data-t="cb_s3">Difficulties</span></div><div class="stat"><b>RU · EN</b><span data-t="cb_s4">Languages</span></div></div>
+        <div class="btns rv"><a class="cta" href="#checkered-test"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="cb_join">Join the beta</span></a></div>
+      </div>
+      <div class="media rv order-media" data-media>
+        <div class="track portrait">
+          <figure class="vid"><video src="assets/checkered/trailer.mp4" poster="assets/checkered/poster.jpg" playsinline preload="none" controls></video><button class="playov" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption data-t="trailer">Trailer</figcaption></figure>
+          <figure><img src="assets/checkered/01-menu.jpg" alt="" loading="lazy"><figcaption data-t="cb_c1">Main menu</figcaption></figure>
+          <figure><img src="assets/checkered/02-chapters.jpg" alt="" loading="lazy"><figcaption data-t="cb_c2">War chapters</figcaption></figure>
+          <figure><img src="assets/checkered/03-medieval.jpg" alt="" loading="lazy"><figcaption data-t="cb_c3">Middle Ages</figcaption></figure>
+          <figure><img src="assets/checkered/04-ww2.jpg" alt="" loading="lazy"><figcaption data-t="cb_c4">World War II</figcaption></figure>
+          <figure><img src="assets/checkered/05-future.jpg" alt="" loading="lazy"><figcaption data-t="cb_c5">The future</figcaption></figure>
+          <figure><img src="assets/checkered/06-notebook.jpg" alt="" loading="lazy"><figcaption data-t="cb_c6">Enemy notebook</figcaption></figure>
+          <figure><img src="assets/checkered/07-finale.jpg" alt="" loading="lazy"><figcaption data-t="cb_c7">Four eras</figcaption></figure>
+        </div>
+        <div class="mnav"><div class="mdots"></div><span class="swipe-tip" data-t="swipe_lr">← swipe →</span><div class="marr"><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" id="checkered-test">
+    <div class="wrap dlgrid">
+      <div>
+        <div class="kicker rv" data-t="ct_kick">My game, Checkered Battle</div>
+        <h2 class="rv" data-t="ct_title">Closed beta testing</h2>
+        <p class="lead rv" data-t="ct_lead">If anyone is interested in closed beta testing, come join us! Android only, it takes two minutes.</p>
+        <div class="steps">
+          <div class="step rv"><div><h4 data-t="ct1h">Join the Google Group</h4><p data-t="ct1p">Use the same Google account as on your phone.</p><a class="lnk" href="https://groups.google.com/g/checkered-battle-test" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0h-1.1A4.6 4.6 0 0 1 17 16.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg><span data-t="mt1b">Join the group</span></a></div></div>
+          <div class="step rv"><div><h4 data-t="mt2h">Become a tester</h4><p data-t="mt2p">Open the testing page and press “Become a tester”.</p><a class="lnk" href="https://play.google.com/apps/testing/com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span data-t="mt2b">Become a tester</span></a></div></div>
+          <div class="step rv"><div><h4 data-t="mt3h">Download the game</h4><p data-t="ct3p">It's better to wait 15 minutes after the second step to download the game.</p><a class="lnk" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span data-t="ct3b">Download Checkered Battle</span></a></div></div>
+        </div>
+        <div class="note rv"><span data-t="mt_note"><b>Do not delete the game for 14 days.</b> Thanks in advance!</span></div>
+      </div>
+      <div class="qr rv"><img src="assets/checkered/qr.png" alt="QR code — Checkered Battle test group"><p data-t="qr_ml">Scan to start from step 1 on your phone</p></div>
+    </div>
   </section>
 
   <!-- ============ SURVIVE ============ -->
@@ -526,8 +613,18 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
 /* ---------- EN / RU ---------- */
 (function(){
   var RU={
-    nav1:'Выжить 2030',nav2:'Молот',nav3:'Аптека',nav4:'Ставка',nav5:'Гараж',
-    tl_sv:'Выжить 2030',tl_ap:'Аптека 2030',tl_st:'Ставка на чемпиона',tl_ga:'Гараж',
+    nav0:'Битва в Клетку',nav1:'Выжить 2030',nav2:'Молот',nav3:'Аптека',nav4:'Ставка',nav5:'Гараж',
+    tl_sv:'Выжить 2030',tl_cb:'Битва в Клетку',tl_more:'Скоро ещё',st_soon:'Скоро',
+    feat_rib:'Новинка · Закрытый тест',feat_go:'Стать тестером →',
+    cb_badge:'Закрытый тест в Google Play · Android',cb_title:'Битва <em>в Клетку</em>',
+    cb_lead:'Tower defense, нарисованный фломастером в тетради в клетку. Рисуйте бойцов пальцем прямо на карте, собирайте чернила с поверженных врагов и удерживайте базу — от рыцарей и катапульт до танков и роботов.',
+    cb_f1:'<b>Четыре эпохи войны.</b> Средневековье, Вторая мировая, наши дни и будущее — в каждой свои бойцы, враги и боссы.',
+    cb_f2:'<b>Рисуй и сражайся.</b> Бойцы появляются там, где вы их нарисовали, а чернила с врагов — единственная валюта.',
+    cb_f3:'<b>Погода, боссы, улучшения.</b> Бури, туман и ночные бои, магазин улучшений и три уровня сложности.',
+    cb_s1:'Эпохи',cb_s2:'Уровней',cb_s3:'Сложности',cb_s4:'Языки',cb_join:'Стать тестером',
+    cb_c1:'Главное меню',cb_c2:'Главы войны',cb_c3:'Средневековье',cb_c4:'Вторая мировая',cb_c5:'Будущее',cb_c6:'Блокнот врагов',cb_c7:'Четыре эпохи',
+    ct_kick:'Моя игра «Битва в Клетку»',ct_title:'Закрытое тестирование',ct_lead:'Если кому интересно закрытое тестирование — присоединяйтесь! Только Android, это займёт пару минут.',
+    ct1h:'Вступите в Google-группу',ct1p:'Используйте тот же Google-аккаунт, что и на телефоне.',ct3p:'Скачать игру лучше, подождав минут 15 после второго шага.',ct3b:'Скачать «Битву в Клетку»',tl_ap:'Аптека 2030',tl_st:'Ставка на чемпиона',tl_ga:'Гараж',
     dev_badge:'В разработке',play_gh:'Играть на GitHub',
     ap_title:'Нижневартовск 2030: «Аптека»',
     ap_lead:'Ядерная зима, военная диктатура, талоны распределения. Вы — провизор Государственного Аптечного Пункта №4, и между людьми и лекарствами — только ваше бронированное окно. Проверяйте паспорта и талоны, меряйте фон дозиметром, ищите поддельные печати — и решайте, кто получит помощь.',
