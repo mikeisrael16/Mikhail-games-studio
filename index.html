@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mikhail Game Studio — games</title>
-<meta name="description" content="Mikhail Game Studio is a creative indie game development studio: Survive in Nizhnevartovsk 2030, Checkered Battle, Molot, IDF vs Terror, Pharmacy 2030, Bet on the Champion, Garage in Nizhnevartovsk.">
+<meta name="description" content="Mikhail Game Studio is a creative indie game development studio: Survive in Nizhnevartovsk 2030, Checkered Battle, Molot, Checkered Football, Molot, IDF vs Terror, Pharmacy 2030, Bet on the Champion, Garage in Nizhnevartovsk.">
 <meta property="og:title" content="Mikhail Game Studio">
-<meta property="og:description" content="Indie games: Survive in Nizhnevartovsk 2030 is out on Google Play, Checkered Battle is ready for release, Molot is in closed test.">
+<meta property="og:description" content="Indie games on Google Play: Survive in Nizhnevartovsk 2030, Checkered Battle, Molot, Checkered Football and Molot. Checkered Football — join the closed test.">
 <meta property="og:image" content="https://mikeisrael16.github.io/Mikhail-games-studio/assets/studio/logo.jpg">
 <meta name="theme-color" content="#140f0b">
 <link rel="icon" href="assets/studio/logo-mark.png">
@@ -131,7 +131,7 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 .hero-logo{width:clamp(96px,14vw,150px);filter:drop-shadow(0 0 30px var(--glow));margin-bottom:18px;animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 #studio p.lead{margin:20px auto 0;text-align:center}
-.games{display:grid;grid-template-columns:repeat(8,1fr);gap:16px;margin-top:26px;width:100%;max-width:1060px}
+.games{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin-top:26px;width:100%;max-width:1160px}
 .tile{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .25s}
 .tile:hover{transform:translateY(-5px)}
 .tile .ic{position:relative;width:100%;aspect-ratio:1;border-radius:22%;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12)}
@@ -150,13 +150,14 @@ p.lead{font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:var(--muted);max-w
 /* game palettes */
 #survive h2{font-family:Georgia,'Times New Roman',serif;text-transform:none;font-weight:400;letter-spacing:0}
 #survive h2 em{display:block;font-style:normal;color:transparent;-webkit-text-stroke:2px var(--accent);font-size:1.5em;line-height:1}
-#survive .badge{color:#4ade80}
-#checkered .badge{color:var(--accent2)}
+#survive .badge,#checkered .badge,#molot .badge{color:#4ade80}
+#football .badge{color:#ffb4a8}
+#football h2 em{font-style:normal;color:var(--accent)}
 #checkered h2 em{font-style:normal;color:var(--accent)}
 #survive-dl .dlgrid{display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
 #molot h2{font-size:clamp(48px,8vw,100px);letter-spacing:.02em}
 #molot h2 span{color:var(--red)}
-#checkered-test .dlgrid,#molot-test .dlgrid{display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
+#football-test .dlgrid{display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
 #idf h2 .vs{font-size:.5em;vertical-align:middle;color:var(--accent);margin:0 .15em}
 #idf .badge{color:var(--accent2)}
 .stats{display:flex;gap:26px;margin-top:22px;flex-wrap:wrap}
@@ -174,12 +175,12 @@ footer{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:
 @media (max-width:900px){
   .track.portrait figure{flex:0 0 72%}
   .deck{scroll-snap-type:y proximity}
-  .split,#survive-dl .dlgrid,#checkered-test .dlgrid,#molot-test .dlgrid{grid-template-columns:1fr;gap:24px}
+  .split,#survive-dl .dlgrid,#football-test .dlgrid{grid-template-columns:1fr;gap:24px}
   .slide{padding:76px 16px 56px}
   .dots{display:none}
-  .games{grid-template-columns:repeat(4,1fr);gap:14px 10px;max-width:440px;margin-top:20px}
+  .games{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 8px;max-width:460px;margin-top:20px}
   .tile b{font-size:9.5px;min-height:2.4em}
-  .tile small{font-size:7px;padding:3px 6px;letter-spacing:.06em}
+  .tile small{font-size:7px;padding:3px 6px;letter-spacing:.04em;max-width:100%;overflow:hidden;text-overflow:ellipsis}
   .tile .ic{border-radius:22%}
   .qr{display:none}
   .order-media{order:-1}
@@ -301,6 +302,7 @@ h2{position:relative}
     <a href="#survive" data-t="nav1">Survive 2030</a>
     <a href="#checkered" data-t="nav0">Checkered Battle</a>
     <a href="#molot" data-t="nav2">Molot</a>
+    <a href="#football" data-t="nav6">Football</a>
     <a href="#idf">IDF</a>
     <a href="#apteka" data-t="nav3">Pharmacy</a>
     <a href="#stavka" data-t="nav4">Champion</a>
@@ -335,8 +337,9 @@ h2{position:relative}
       
       <div class="games rv">
         <a class="tile t-live" href="#survive"><span class="ic"><img src="assets/tiles/survive.jpg" alt=""></span><b data-t="tl_sv">Survive 2030</b><small class="st-live" data-t="st_live">On Google Play</small></a>
-        <a class="tile t-soon" href="#checkered"><span class="ic"><img src="assets/tiles/checkered.jpg" alt=""></span><b data-t="tl_cb">Checkered Battle</b><small class="st-soon" data-t="st_rel">Release soon</small></a>
-        <a class="tile t-test" href="#molot"><span class="ic"><img src="assets/tiles/molot.jpg" alt=""></span><b data-t="molot_name">Molot</b><small class="st-test" data-t="st_test">Closed test</small></a>
+        <a class="tile t-live" href="#checkered"><span class="ic"><img src="assets/tiles/checkered.jpg" alt=""></span><b data-t="tl_cb">Checkered Battle</b><small class="st-live" data-t="st_live">On Google Play</small></a>
+        <a class="tile t-live" href="#molot"><span class="ic"><img src="assets/tiles/molot.jpg" alt=""></span><b data-t="molot_name">Molot</b><small class="st-live" data-t="st_live">On Google Play</small></a>
+        <a class="tile t-test" href="#football"><span class="ic"><img src="assets/tiles/football.jpg" alt=""></span><b data-t="tl_cf">Checkered Football</b><small class="st-test" data-t="st_test">Closed test</small></a>
         <a class="tile t-dev" href="#idf"><span class="ic"><img src="assets/tiles/idf.jpg" alt=""></span><b>IDF vs Terror</b><small class="st-dev" data-t="st_dev">In development</small></a>
         <a class="tile t-dev" href="#apteka"><span class="ic"><img src="assets/tiles/apteka.jpg" alt=""></span><b data-t="tl_ap">Pharmacy 2030</b><small class="st-dev" data-t="st_dev">In development</small></a>
         <a class="tile t-dev" href="#stavka"><span class="ic"><img src="assets/tiles/stavka.jpg" alt=""></span><b data-t="tl_st">Bet on the Champion</b><small class="st-dev" data-t="st_dev">In development</small></a>
@@ -403,7 +406,7 @@ h2{position:relative}
   <section class="slide game" id="checkered" style="--bgimg:url(assets/checkered/poster.jpg)">
     <div class="wrap split">
       <div>
-        <div class="badge rv"><i></i><span data-t="cb_badge">Ready for release · Closed test on Google Play</span></div>
+        <div class="badge rv"><i></i><span data-t="cb_badge">Out now on Google Play</span></div>
         <h2 class="rv" data-t="cb_title">Checkered <em>Battle</em></h2>
         <p class="lead rv" data-t="cb_lead">A tower defense drawn with a felt-tip pen in a squared notebook. Draw your soldiers right on the map with your finger, collect ink from fallen enemies and hold the base — from knights and catapults to tanks and robots.</p>
         <ul class="feats rv">
@@ -412,7 +415,7 @@ h2{position:relative}
           <li><span data-t="cb_f3"><b>Weather, bosses, upgrades.</b> Storms, fog and night battles, a shop for upgrades and three difficulty levels.</span></li>
         </ul>
         <div class="stats rv"><div class="stat"><b>4</b><span data-t="cb_s1">Eras</span></div><div class="stat"><b>40</b><span data-t="cb_s2">Levels</span></div><div class="stat"><b>3</b><span data-t="cb_s3">Difficulties</span></div><div class="stat"><b>RU · EN</b><span data-t="cb_s4">Languages</span></div></div>
-        <div class="btns rv"><a class="cta" href="#checkered-test"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="cb_join">Join the beta</span></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.6 8.7-3.3 3.3 3.3 3.3 3.8-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#f63448" d="m13.3 12 3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/></svg><span><small data-t="gp_test">Closed test</small><b>Google Play</b></span></a></div>
+        <div class="btns rv"><a class="gp" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.6 8.7-3.3 3.3 3.3 3.3 3.8-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#f63448" d="m13.3 12 3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/></svg><span><small data-t="gp_small">Get it on</small><b>Google Play</b></span></a></div>
       </div>
       <div class="media rv order-media" data-media>
         <div class="track">
@@ -426,28 +429,12 @@ h2{position:relative}
     </div>
   </section>
 
-  <section class="slide grid-bg alt" id="checkered-test">
-    <div class="wrap dlgrid">
-      <div>
-        <div class="kicker rv" data-t="ct_kick">My game, Checkered Battle</div>
-        <h2 class="rv" data-t="ct_title">Closed beta testing</h2>
-        <p class="lead rv" data-t="ct_lead">If anyone is interested in closed beta testing, come join us! Android only, it takes two minutes.</p>
-        <div class="steps">
-          <div class="step rv"><div><h4 data-t="ct1h">Join the Google Group</h4><p data-t="ct1p">Use the same Google account as on your phone.</p><a class="lnk" href="https://groups.google.com/g/checkered-battle-test" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0h-1.1A4.6 4.6 0 0 1 17 16.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg><span data-t="mt1b">Join the group</span></a></div></div>
-          <div class="step rv"><div><h4 data-t="mt2h">Become a tester</h4><p data-t="mt2p">Open the testing page and press “Become a tester”.</p><a class="lnk" href="https://play.google.com/apps/testing/com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span data-t="mt2b">Become a tester</span></a></div></div>
-          <div class="step rv"><div><h4 data-t="mt3h">Download the game</h4><p data-t="ct3p">It's better to wait 15 minutes after the second step to download the game.</p><a class="lnk" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.checkeredbattle" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span data-t="ct3b">Download Checkered Battle</span></a></div></div>
-        </div>
-        <div class="note rv"><span data-t="mt_note"><b>Do not delete the game for 14 days.</b> Thanks in advance!</span></div>
-      </div>
-      <div class="qr rv"><img src="assets/checkered/qr.png" alt="QR code — Checkered Battle test group"><p data-t="qr_ml">Scan to start from step 1 on your phone</p></div>
-    </div>
-  </section>
 
   <!-- ============ MOLOT ============ -->
   <section class="slide game" id="molot" style="--bgimg:url(assets/molot/poster.jpg)">
     <div class="wrap split">
       <div>
-        <div class="badge rv"><i></i><span data-t="ml_badge">Closed test on Google Play · Android</span></div>
+        <div class="badge rv"><i></i><span data-t="ml_badge">Out now on Google Play</span></div>
         <h2 class="rv" data-t="ml_title">Mo<span>l</span>ot</h2>
         <p class="lead rv" data-t="ml_lead">Nizhnevartovsk, 1996. Mikhail Molotov, known as “Molot”, came to the garages to talk — and all he has is a bat. A side-scrolling action game in the spirit of 90s Russian crime films: garages, the market, the sauna, the station and the gangs that run the city.</p>
         <ul class="feats rv">
@@ -456,7 +443,7 @@ h2{position:relative}
           <li><span data-t="ml_f3"><b>Living levels.</b> Smash crates and phone booths, blow up cars, collect “Kino” tapes.</span></li>
         </ul>
         <div class="btns rv">
-          <a class="cta" href="#molot-test"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="ml_join">Join the test</span></a>
+          <a class="gp" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.molot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.6 8.7-3.3 3.3 3.3 3.3 3.8-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#f63448" d="m13.3 12 3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/></svg><span><small data-t="gp_small">Get it on</small><b>Google Play</b></span></a>
         </div>
       </div>
       <div class="media rv order-media" data-media>
@@ -475,20 +462,47 @@ h2{position:relative}
     </div>
   </section>
 
-  <section class="slide grid-bg alt" id="molot-test">
+
+  <!-- ============ CHECKERED FOOTBALL ============ -->
+  <section class="slide game" id="football" style="--bgimg:url(assets/football/poster.jpg)">
+    <div class="wrap split">
+      <div>
+        <div class="badge rv"><i></i><span data-t="cf_badge">Closed test on Google Play · Android</span></div>
+        <h2 class="rv" data-t="cf_title">Checkered <em>Football</em></h2>
+        <p class="lead rv" data-t="cf_lead">Turn-based football drawn with a marker on squared paper. Pick a national team, set the formation and tactics, and outplay your opponent move by move: passes, dribbles, tackles and shots — every turn is a decision.</p>
+        <ul class="feats rv">
+          <li><span data-t="cf_f1"><b>65 national teams.</b> Hand-drawn flags, star players with special abilities, formations and tactics.</span></li>
+          <li><span data-t="cf_f2"><b>Checkered World Cup.</b> Groups and play-offs saved after every match — plus friendlies and a training mode.</span></li>
+          <li><span data-t="cf_f3"><b>Real football on paper.</b> Weather, fouls and cards, penalties, offside, injuries, commentary — and a 2-player mode on one phone.</span></li>
+        </ul>
+        <div class="stats rv"><div class="stat"><b>65</b><span data-t="cf_s1">Teams</span></div><div class="stat"><b>16</b><span data-t="cf_s2">Turns per match</span></div><div class="stat"><b>6</b><span data-t="cf_s3">Weathers</span></div><div class="stat"><b>8</b><span data-t="cf_s4">Languages</span></div></div>
+        <div class="btns rv"><a class="cta" href="#football-test"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-t="cb_join">Join the beta</span></a></div>
+      </div>
+      <div class="media rv order-media" data-media>
+        <div class="track">
+          <figure><img src="assets/football/02-match.jpg" alt="" loading="lazy"><figcaption data-t="cf_c2">Match · passes and shots</figcaption></figure>
+          <figure><img src="assets/football/01-menu.jpg" alt="" loading="lazy"><figcaption data-t="cf_c1">Menu · Teams · Match setup</figcaption></figure>
+          <figure><img src="assets/football/03-worldcup.jpg" alt="" loading="lazy"><figcaption data-t="cf_c3">Checkered World Cup</figcaption></figure>
+        </div>
+        <div class="mnav"><div class="mdots"></div><span class="swipe-tip" data-t="swipe_lr">← swipe →</span><div class="marr"><button data-d="-1" aria-label="Previous">←</button><button data-d="1" aria-label="Next">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide grid-bg alt" id="football-test">
     <div class="wrap dlgrid">
       <div>
-        <div class="kicker rv" data-t="mt_kick">My new game Molot</div>
-        <h2 class="rv" data-t="mt_title">Closed test</h2>
-        <p class="lead rv" data-t="mt_lead">Help release Molot on Google Play — become a tester. It takes two minutes, Android only.</p>
+        <div class="kicker rv" data-t="ft_kick">My game, Checkered Football</div>
+        <h2 class="rv" data-t="ct_title">Closed beta testing</h2>
+        <p class="lead rv" data-t="ct_lead">If anyone is interested in closed beta testing, come join us! Android only, it takes two minutes.</p>
         <div class="steps">
-          <div class="step rv"><div><h4 data-t="mt1h">Join the Google Group</h4><p data-t="mt1p">Use the same Google account as on your phone.</p><a class="lnk" href="https://groups.google.com/g/molot-test" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0h-1.1A4.6 4.6 0 0 1 17 16.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg><span data-t="mt1b">Join the group</span></a></div></div>
-          <div class="step rv"><div><h4 data-t="mt2h">Become a tester</h4><p data-t="mt2p">Open the testing page and press “Become a tester”.</p><a class="lnk" href="https://play.google.com/apps/testing/com.mikhailgamestudio.molot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span data-t="mt2b">Become a tester</span></a></div></div>
-          <div class="step rv"><div><h4 data-t="mt3h">Download the game</h4><p data-t="mt3p">It is best to wait about 15 minutes after the second step before downloading the game.</p><a class="lnk" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.molot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span data-t="mt3b">Download Molot</span></a></div></div>
+          <div class="step rv"><div><h4 data-t="ct1h">Join the Google Group</h4><p data-t="ct1p">Use the same Google account as on your phone.</p><a class="lnk" href="https://groups.google.com/g/cfootball-test" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0h-1.1A4.6 4.6 0 0 1 17 16.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg><span data-t="mt1b">Join the group</span></a></div></div>
+          <div class="step rv"><div><h4 data-t="mt2h">Become a tester</h4><p data-t="mt2p">Open the testing page and press “Become a tester”.</p><a class="lnk" href="https://play.google.com/apps/testing/com.mikhailgamestudio.checkeredfootball" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span data-t="mt2b">Become a tester</span></a></div></div>
+          <div class="step rv"><div><h4 data-t="mt3h">Download the game</h4><p data-t="ct3p">It's better to wait 15 minutes after the second step to download the game.</p><a class="lnk" href="https://play.google.com/store/apps/details?id=com.mikhailgamestudio.checkeredfootball" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span data-t="ft3b">Download Checkered Football</span></a></div></div>
         </div>
         <div class="note rv"><span data-t="mt_note"><b>Do not delete the game for 14 days.</b> Thanks in advance!</span></div>
       </div>
-      <div class="qr rv"><img src="assets/molot/qr.png" alt="QR code — Molot test group"><p data-t="qr_ml">Scan to start from step 1 on your phone</p></div>
+      <div class="qr rv"><img src="assets/football/qr.png" alt="QR code — Checkered Football test group"><p data-t="qr_ml">Scan to start from step 1 on your phone</p></div>
     </div>
   </section>
 
@@ -618,15 +632,14 @@ h2{position:relative}
       <div class="mascot sm rv" id="mascot2"><div class="m-glow"></div><div class="m-shadow"></div><div class="ld-bear"><img src="assets/studio/bear_body.webp" alt=""><img class="hd" src="assets/studio/bear_head.webp" alt="Mikhail Game Studio bear"></div></div>
       <div class="kicker rv" style="color:#ffe2a8" data-t="c_kick">Mikhail Game Studio</div>
       <h2 class="rv" style="font-size:clamp(34px,6vw,76px)" data-t="c_title">More games are coming.</h2>
-      <p class="lead rv" data-t="c_lead">Download Survive in Nizhnevartovsk 2030, join the Checkered Battle and Molot tests and follow us — every tester, review and follower helps a small studio a lot.</p>
+      <p class="lead rv" data-t="c_lead">Download Survive in Nizhnevartovsk 2030, Checkered Battle, Molot, Checkered Football and Molot on Google Play, join the Checkered Football test and follow us — every download, review and follower helps a small studio a lot.</p>
       <div class="soccards rv"><a class="sc s-ig" href="https://www.instagram.com/mikhail_game_studio/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg><span>Instagram</span></a><a class="sc s-tt" href="https://www.tiktok.com/@michaelshterenber" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg><span>TikTok</span></a><a class="sc s-yt" href="https://youtube.com/@mikhailgamestudio" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-yt"/></svg><span>YouTube</span></a></div>
       <div class="btns rv" style="justify-content:center">
         <a class="gp" href="https://play.google.com/store/apps/details?id=com.mikhail.surviveinnizhnevartovsk" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><path fill="#00d7fe" d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.6 8.7-3.3 3.3 3.3 3.3 3.8-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.3.1l11.7 6.8-3.3 3.3z"/><path fill="#f63448" d="m13.3 12 3.3 3.3-11.7 6.8c-.5.3-1 .3-1.3.1z"/></svg>
           <span><small>Survive 2030</small><b>Google Play</b></span>
         </a>
-        <a class="cta" href="#checkered-test"><span data-t="c_cb">Test Checkered Battle</span></a>
-        <a class="cta ghost" href="#molot-test"><span data-t="c_molot">Test Molot</span></a>
+        <a class="cta" href="#football-test"><span data-t="c_cf">Test Checkered Football</span></a>
       </div>
     </div>
     <footer data-t="foot">© Mikhail Game Studio. Our games are made for entertainment and carry no political message.</footer>
@@ -684,7 +697,7 @@ h2{position:relative}
     s.insertBefore(e,s.firstChild.nextSibling);});
   // mascot interaction
   var m=document.getElementById('mascot'),bub=document.getElementById('bubble'),k=0;
-  var LINES={en:['Do u like games?','Play our games!','Follow us! 🐾','Checkered Battle is coming!','Tap me again 😄'],ru:['Любишь игры?','Играй в наши игры!','Подписывайся! 🐾','Скоро «Битва в Клетку»!','Нажми ещё 😄']};
+  var LINES={en:['Do u like games?','Play our games!','Follow us! 🐾','Checkered Battle is out!','Tap me again 😄'],ru:['Любишь игры?','Играй в наши игры!','Подписывайся! 🐾','«Битва в Клетку» уже в Google Play!','Нажми ещё 😄']};
   m.addEventListener('click',function(){k=(k+1)%5;var L=LINES[document.documentElement.lang==='ru'?'ru':'en'];bub.textContent=L[k];bub.classList.remove('pop');void bub.offsetWidth;bub.classList.add('pop');
     m.classList.remove('jump');void m.offsetWidth;m.classList.add('jump');});
   var head=m.querySelector('.m-head');
@@ -706,8 +719,8 @@ h2{position:relative}
   var RU={
     nav0:'Битва в Клетку',nav1:'Выжить 2030',nav2:'Молот',nav3:'Аптека',nav4:'Ставка',nav5:'Гараж',
     tl_sv:'Выжить 2030',tl_cb:'Битва в Клетку',tl_more:'Скоро ещё',st_soon:'Скоро',
-    st_rel:'Скоро релиз',follow:'Мы в соцсетях',bub0:'Любишь игры?',gp_test:'Закрытый тест',c_cb:'Тест «Битвы в Клетку»',
-    cb_badge:'Готова к выходу · Закрытый тест в Google Play',cb_title:'Битва <em>в Клетку</em>',
+    st_rel:'Скоро релиз',nav6:'Футбол',tl_cf:'Футбол в Клетку',c_cf:'Тест «Футбола в Клетку»',cf_badge:'Закрытый тест в Google Play · Android',cf_title:'Футбол <em>в Клетку</em>',cf_lead:'Пошаговый футбол, нарисованный маркером на листе в клетку. Выберите сборную, схему и тактику и переиграйте соперника ход за ходом: пасы, финты, отборы и удары — каждый ход это решение.',cf_f1:'<b>65 сборных.</b> Нарисованные от руки флаги, звёздные игроки со спецспособностями, схемы и тактики.',cf_f2:'<b>«ЧМ в Клетку».</b> Группы и плей-офф с сохранением после каждого матча, а ещё товарищеские матчи и тренировка.',cf_f3:'<b>Настоящий футбол на бумаге.</b> Погода, фолы и карточки, пенальти, офсайд, травмы, комментатор — и режим вдвоём на одном телефоне.',cf_s1:'Сборных',cf_s2:'Ходов за матч',cf_s3:'Видов погоды',cf_s4:'Языков',cf_c1:'Меню · Сборные · Настройка матча',cf_c2:'Матч · пасы и удары',cf_c3:'ЧМ в Клетку',ft_kick:'Моя игра «Футбол в Клетку»',ft3b:'Скачать «Футбол в Клетку»',follow:'Мы в соцсетях',bub0:'Любишь игры?',gp_test:'Закрытый тест',c_cb:'Тест «Битвы в Клетку»',
+    cb_badge:'Уже в Google Play',cb_title:'Битва <em>в Клетку</em>',
     cb_lead:'Tower defense, нарисованный фломастером в тетради в клетку. Рисуйте бойцов пальцем прямо на карте, собирайте чернила с поверженных врагов и удерживайте базу — от рыцарей и катапульт до танков и роботов.',
     cb_f1:'<b>Четыре эпохи войны.</b> Средневековье, Вторая мировая, наши дни и будущее — в каждой свои бойцы, враги и боссы.',
     cb_f2:'<b>Рисуй и сражайся.</b> Бойцы появляются там, где вы их нарисовали, а чернила с врагов — единственная валюта.',
@@ -752,7 +765,7 @@ h2{position:relative}
     dl3h:'Поверните телефон горизонтально',dl3p:'Игра сделана для горизонтального режима. Включите звук — музыка создаёт атмосферу.',
     dl4h:'Выживайте!',dl4p:'Прогресс сохраняется автоматически каждое утро в убежище, а язык (русский или английский) можно сменить в меню.',
     qr_sv:'Наведите камеру телефона, чтобы открыть игру в Google Play',
-    ml_badge:'Закрытый тест в Google Play · Android',ml_title:'Мо<span>л</span>от',
+    ml_badge:'Уже в Google Play',ml_title:'Мо<span>л</span>от',
     ml_lead:'Нижневартовск, 1996 год. Михаил Молотов по прозвищу «Молот» пришёл в гаражи поговорить — а у него с собой только бита. Экшен с боковой прокруткой в духе криминального кино 90-х: гаражи, рынок, сауна, вокзал и банды, которые держат город.',
     ml_f1:'<b>10 глав.</b> От гаражей «Северный» до дачи Хозяина — в каждой свой босс.',
     ml_f2:'<b>Уличные драки.</b> Бита, удары ногой, пистолет с маленьким магазином и выносливость, которая заканчивается.',
@@ -770,7 +783,7 @@ h2{position:relative}
     idf_s1:'Кампаний',idf_s2:'Уровней',idf_s3:'Видов юнитов',idf_play:'Играть в раннюю версию',
     idf_c1:'Главное меню',idf_c2:'Эзра Мор',idf_c3:'Свободный Париж',idf_c4:'Свободный Париж · Волна 2',idf_c5:'Выбор кампании',idf_c6:'Полицейский участок',idf_c7:'Выбор отряда',
     c_kick:'Mikhail Game Studio',c_title:'Новые игры уже в пути.',
-    c_lead:'Скачайте «Выжить в Нижневартовске 2030», станьте тестером «Битвы в Клетку» и «Молота» и подписывайтесь на нас — каждый тестер, отзыв и подписчик очень помогает маленькой студии.',
+    c_lead:'Скачайте «Выжить в Нижневартовске 2030», «Битву в Клетку» и «Молот» в Google Play, станьте тестером «Футбола в Клетку» и подписывайтесь на нас — каждое скачивание, отзыв и подписчик очень помогают маленькой студии.',
     c_molot:'Тестировать «Молот»',
     foot:'© Mikhail Game Studio. Наши игры созданы в развлекательных целях и не несут политического контекста.'
   };
